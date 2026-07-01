@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+backend/input_stream/*
+!backend/input_stream/.gitkeep
+backend/output_data/*
+!backend/output_data/.gitkeep
+backend/checkpoint/
+.DS_Store
